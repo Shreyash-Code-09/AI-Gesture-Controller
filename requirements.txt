@@ -1,0 +1,22 @@
+# AI Virtual Gesture Controller — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core computer vision & hand tracking
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# GUI automation (mouse control, screenshots, media keys)
+pyautogui>=0.9.54
+
+# System volume control (Windows)
+pycaw>=20181226; sys_platform == "win32"
+comtypes>=1.2.0; sys_platform == "win32"
+
+# Screen brightness control (cross-platform)
+screen-brightness-control>=0.22.0
+
+# Optional extras used in future extensions
+# cvzone>=1.5.6          # higher-level CV helpers
+# tensorflow>=2.13.0     # for sign-language recognition extension
+# Pillow>=10.0.0         # image saving helpers
